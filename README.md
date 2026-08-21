@@ -1,6 +1,8 @@
 # Educational Analytics Dashboard
 
-A professional Streamlit demo for educational data cleaning, validation, descriptive analytics, dashboarding, filtering, and exportable reporting. The app is designed as a freelance-friendly portfolio project that shows how messy tabular education data can be transformed into clear, reproducible outputs using Python and pandas.
+A professional Streamlit demo for educational data cleaning, validation, descriptive analytics, dashboarding, filtering, and exportable reporting.
+
+The app is designed as a broad, employment-oriented portfolio project. It shows how messy tabular education data can be transformed into clear, reproducible outputs using Python, pandas, and Streamlit. It is intentionally more general than the historical-archive TFI work: the goal is to demonstrate transferable skills for educational analytics, data analysis, reporting, dashboarding, technical QA, and research support.
 
 ## Live demo
 
@@ -66,8 +68,6 @@ Start the Streamlit app:
 streamlit run app.py
 ```
 
-The local app uses the same light Streamlit theme configured in `.streamlit/config.toml`.
-
 ## Run Tests
 
 ```bash
@@ -92,4 +92,6 @@ https://educational-analytics-dashboard-h7upkza2ggpfqv25u4uskv.streamlit.app/
 
 ## Portfolio Connection
 
-This project complements my portfolio focus on AI model evaluation, STEM reasoning review, reproducible Python workflows, educational analytics, and public-facing data products.
+This project complements a broad portfolio focused on AI evaluation, STEM reasoning review, data analysis, educational analytics, dashboarding, technical QA, reproducible Python workflows, and public-facing data products.
+
+It is useful as a general professional signal because it demonstrates applied data handling rather than a single narrow domain: file ingestion, cleaning, validation, missingness review, range checks, filtering, metrics, visualizations, reporting, and exportable outputs.
